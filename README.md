@@ -3,6 +3,8 @@
 A reimplementation of the engine behind the 1996 Windows 3.1 game *Ace Ventura*, written in
 C++17 on SDL2. It runs the original game's data files on modern Linux and Windows.
 
+![ace-sdl running the original game](media/screenshot.png)
+
 **No game data is included.** You need your own copy of the original game; ace-sdl reads its
 files (`ACE.BIN`, the other `.bin` scene files and the rest of the installed game directory).
 
