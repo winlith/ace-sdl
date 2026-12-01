@@ -43,6 +43,11 @@ if(ACE_BUILD_APP)
 
   add_executable(ace src/app/main.cpp)
   target_link_libraries(ace PRIVATE ace_app)
+  if(MSVC)
+    # A Windows-subsystem program (no console window), still entered through the standard main().
+    set_target_properties(ace PROPERTIES WIN32_EXECUTABLE ON)
+    target_link_options(ace PRIVATE /ENTRY:mainCRTStartup)
+  endif()
 
   # The assets (fonts, soundfonts with their licences) are copied next to the ace binary on every
   # build, not only at configure time.
