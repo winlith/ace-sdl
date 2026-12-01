@@ -1,0 +1,13 @@
+TimGM6mb.sf2 - General MIDI soundfont by Tim Brechbill.
+
+Copyright: 2004 Tim Brechbill <https://www.timbrechbill.com>
+           2010 David Bolton <davidkbolton@gmail.com>
+(as stated in the Debian package's debian/copyright, Files: TimGM6mb.sf2)
+
+Licence: GNU General Public License version 2 (text in COPYING).
+
+Source: https://deb.debian.org/debian/pool/main/t/timgm6mb-soundfont/timgm6mb-soundfont_1.3.orig.tar.gz
+  tarball sha256:      af8f3a00e416dfb262bcaa904a1c84df04a51b72bbc1313aed012bc754bdf99b
+  TimGM6mb.sf2 sha256: c5378b62028c920cb11e4803327983fee2f2cdff5dc89c708e39da417e51c854
+
+Used only as data by the game: it is played through FluidSynth (SDL2_mixer) to render music.

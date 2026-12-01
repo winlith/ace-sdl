@@ -1,0 +1,16 @@
+gamedata*/
+build/
+__pycache__/
+*.pyc
+.re/
+.superpowers/
+.cache/
+build-ps2/
+acegame.sav.orig
+info.sys
+padlog.txt
+runallscenes.sh
+docs/re/
+docs/superpowers/
+tools/
+tests/
